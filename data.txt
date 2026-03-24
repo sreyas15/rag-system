@@ -1,0 +1,7 @@
+Machine learning is a subset of artificial intelligence that allows systems to learn from data.
+
+Deep learning is a type of machine learning based on neural networks.
+
+CNN (Convolutional Neural Network) is used for image processing tasks.
+
+RNN (Recurrent Neural Network) is used for sequential data.
